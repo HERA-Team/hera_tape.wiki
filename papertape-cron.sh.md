@@ -14,7 +14,7 @@ The dump process requires a locally configured dump directory
 ## process
   1. script checks for the existence of an $override_file to determine if should continue dumping
   2. it creates a lock file for the process so multiple dumps cannot run simultaneously
-  3. runs the dump script itself ([bin/papertape-prod_dump.py](https://gitlab.sas.upenn.edu/hpc/paper-dump/wikis/papertape-prod_dump.py))
+  3. runs the dump script itself ([bin/papertape-prod_dump.py](papertape-prod_dump.py))
   4. after that script completes, it reschedule itself to run again with an "at job" (scheduled as 'now +10 min')
 
 [back to home](home)
